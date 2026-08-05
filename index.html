@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>URLSearch</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#8064b8">
+
+</head>
+
+
+<body>
+
+
+<header class="header">
+
+    <img 
+    src="assets/logo.png" 
+    alt="URLSearch logo"
+    class="logo">
+
+    <h1>URLSearch</h1>
+
+    <p>
+        Your lightweight internet launcher
+    </p>
+
+</header>
+
+
+
+<main>
+
+
+    <div class="search-box">
+
+        <input 
+        id="search"
+        type="text"
+        placeholder="Search URLs..."
+        autocomplete="off">
+
+    </div>
+
+
+
+    <section id="bookmarks">
+
+        <!-- Bookmarks appear here -->
+
+    </section>
+
+
+</main>
+
+
+
+<button 
+id="add-button"
+aria-label="Add bookmark">
+
+    +
+
+</button>
+
+
+
+<div 
+id="popup"
+class="hidden">
+
+
+    <div class="popup-content">
+
+
+        <h2>
+            Add Bookmark
+        </h2>
+
+
+        <input 
+        id="bookmark-name"
+        placeholder="Website name">
+
+
+        <input 
+        id="bookmark-url"
+        placeholder="Website URL">
+
+
+        <button id="save-button">
+            Save
+        </button>
+
+
+        <button id="cancel-button">
+            Cancel
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
