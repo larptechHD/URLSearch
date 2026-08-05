@@ -18,7 +18,9 @@ A lightweight, open-source URL-based search engine and browser project.
 -iOS
 -Windows
 -Chrome OS
-- [ ] Linux
+- Linux
 
 ## License
-MIT
+This project is licensed under the MIT License.
+
+> !!! URLSearch is currently in early development. Features and plans may change as the project progresses !!!
